@@ -1,6 +1,6 @@
 cask "alt-tab-patched" do
-  version "11.10.2"
-  sha256 "8825a1782083930c4bac36a0a1338e8c1b9637d0889c40f8c338c8fff813c5c1"
+  version "11.11.0"
+  sha256 "d383f60ce70849f5833d7c3a741bdef0b08fd92519835c6db01c9943a3ae4c4a"
 
   url "https://github.com/viliampucik/homebrew-tap/releases/download/v#{version}/AltTab-#{version}.zip"
   name "AltTab (patched)"
